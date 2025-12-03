@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hey there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
-<!--
-**azizul987/azizul987** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m [**Azizul Manal Gaumalanga**](https://www), a Computer Science student based in Indonesian.
+I do what I like and what I like.
 
-Here are some ideas to get you started:
+is what I define. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like developing games and network security and I want to focus on these two areas. I want to focus on my life and solve existing problems.
+
+I want to be a useful person for everyone and
+
+try to get rid of as many negative attitudes as possible in the next year.
+
+I hope I can make something useful
+**do the best preapre for the worst**
+#### Fun Facts:
+
+* I Love Dolphin
+* I never seeing a dolphin
+* Blue is my favorite song or color
+* **Hobbies:** Read a book
